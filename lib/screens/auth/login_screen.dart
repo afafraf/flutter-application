@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import '../auth_service.dart';
 import '../../l10n/app_localizations.dart';
+import '../../main.dart';
 
 class LoginScreen extends StatefulWidget {
   LoginScreen({super.key});
@@ -52,7 +53,29 @@ class _LoginScreenState extends State<LoginScreen> {
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-              const SizedBox(height: 100),
+              const SizedBox(height: 50),
+              // Language Selector
+              Align(
+                alignment: Alignment.centerRight,
+                child: Container(
+                  padding: const EdgeInsets.all(5),
+                  decoration: BoxDecoration(
+                    color: Colors.white.withOpacity(0.1),
+                    borderRadius: BorderRadius.circular(12),
+                  ),
+                  child: Row(
+                    mainAxisSize: MainAxisSize.min,
+                    children: [
+                      _buildLangButton('en', 'EN'),
+                      _buildLangDivider(),
+                      _buildLangButton('fr', 'FR'),
+                      _buildLangDivider(),
+                      _buildLangButton('ar', 'AR'),
+                    ],
+                  ),
+                ),
+              ),
+              const SizedBox(height: 30),
               Text(
                 context.translate('welcome_back'),
                 style: Theme.of(context).textTheme.headlineMedium?.copyWith(
@@ -261,6 +284,39 @@ class _LoginScreenState extends State<LoginScreen> {
           ],
         ),
       ),
+    );
+  }
+
+  Widget _buildLangButton(String code, String label) {
+    bool isSelected = Localizations.localeOf(context).languageCode == code;
+    return GestureDetector(
+      onTap: () => MyApp.of(context)?.setLocale(Locale(code)),
+      child: Container(
+        padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 5),
+        decoration: BoxDecoration(
+          color: isSelected
+              ? Colors.white.withOpacity(0.2)
+              : Colors.transparent,
+          borderRadius: BorderRadius.circular(8),
+        ),
+        child: Text(
+          label,
+          style: TextStyle(
+            color: isSelected ? Colors.white : Colors.white60,
+            fontWeight: isSelected ? FontWeight.bold : FontWeight.normal,
+            fontSize: 14,
+          ),
+        ),
+      ),
+    );
+  }
+
+  Widget _buildLangDivider() {
+    return Container(
+      height: 15,
+      width: 1,
+      color: Colors.white24,
+      margin: const EdgeInsets.symmetric(horizontal: 2),
     );
   }
 }

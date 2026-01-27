@@ -1,0 +1,22 @@
+{
+  "welcome_back": "مرحبا بعودتك",
+  "sign_in_continue": "سجّل الدخول للمتابعة",
+  "email": "البريد الإلكتروني",
+  "email_required": "البريد الإلكتروني مطلوب",
+  "password": "كلمة المرور",
+  "password_required": "كلمة المرور مطلوبة",
+  "forgot_password": "هل نسيت كلمة المرور؟",
+  "login": "تسجيل الدخول",
+  "login_google": "الدخول باستخدام جوجل",
+  "no_account": "ليس لديك حساب؟ ",
+  "signup": "إنشاء حساب",
+  "or": "أو",
+  "select_role": "اختر دورك",
+  "how_continue": "اختر كيف تريد المتابعة",
+  "stagiaire": "متدرب",
+  "stagiaire_desc": "الوصول إلى مهامك وموارد التعلم",
+  "supervisor": "مشرف",
+  "supervisor_desc": "إدارة الفريق ومتابعة التقدم",
+  "admin": "مدير",
+  "admin_desc": "تحكم كامل في المنصة"
+}

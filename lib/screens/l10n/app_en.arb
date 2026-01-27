@@ -1,0 +1,22 @@
+{
+  "welcome_back": "Welcome back",
+  "sign_in_continue": "Sign in to continue",
+  "email": "Email",
+  "email_required": "Email is required",
+  "password": "Password",
+  "password_required": "Password is required",
+  "forgot_password": "Forgot password?",
+  "login": "Login",
+  "login_google": "Sign in with Google",
+  "no_account": "Don't have an account? ",
+  "signup": "Sign Up",
+  "or": "OR",
+  "select_role": "Select your role",
+  "how_continue": "Choose your role to continue",
+  "stagiaire": "Stagiaire",
+  "stagiaire_desc": "Access your tasks and learning resources",
+  "supervisor": "Supervisor",
+  "supervisor_desc": "Manage your team and follow progress",
+  "admin": "Admin",
+  "admin_desc": "Full access to manage the platform"
+}
