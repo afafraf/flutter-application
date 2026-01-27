@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "614199142152",
+    "project_id": "condorapp-a6499",
+    "storage_bucket": "condorapp-a6499.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:614199142152:android:fc8c056f245bac3542aebd",
+        "android_client_info": {
+          "package_name": "com.example.flutter_application"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAGCelIphMHepPSNvsOLIwWKwzSwvwJPbw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:614199142152:android:c647d269e69a63c742aebd",
+        "android_client_info": {
+          "package_name": "trainee_trackingapp.com"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAGCelIphMHepPSNvsOLIwWKwzSwvwJPbw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
